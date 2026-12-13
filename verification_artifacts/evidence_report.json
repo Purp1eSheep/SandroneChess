@@ -1,0 +1,100 @@
+{
+  "engine_name": "Stockfish 19",
+  "steps": [
+    {
+      "screenshot": "01_opening_start.png",
+      "phase": "PlayerTurn",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "eval_white": "+0.20",
+      "sandrone_mood": "Neutral",
+      "sandrone_text": "哼，旅行者，又來煩本小姐下棋了嗎？看在你平常還算懂事的份上，法潔歐，準備棋盤。別給我丟人現眼！",
+      "last_voiceline_id": "greeting",
+      "verdict": null,
+      "tier": null,
+      "cp_loss": null,
+      "reasons": [],
+      "best_san": null
+    },
+    {
+      "screenshot": "02_encouraged_e4.png",
+      "phase": "PlayerTurn",
+      "fen": "rnbqkbnr/ppp1pppp/3p4/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "eval_white": "+0.30",
+      "sandrone_mood": "Pleased",
+      "sandrone_text": "唔……這步棋還算勉強入得了本小姐的眼。哼，別誤會，我才不是在誇你！",
+      "last_voiceline_id": "encouraged_best",
+      "verdict": "Encouraged",
+      "tier": "Best",
+      "cp_loss": 0,
+      "reasons": [
+        "積極佔領或爭奪中心關鍵格 e4，擴大己方子力活動空間。"
+      ],
+      "best_san": "e4"
+    },
+    {
+      "screenshot": "03_discouraged_blunder_paused.png",
+      "phase": "AwaitingDiscouragedDecision",
+      "fen": "rnbqkbnr/ppp1pppp/B2p4/8/4P3/8/PPPP1PPP/RNBQK1NR b KQkq - 1 2",
+      "eval_white": "-7.89",
+      "sandrone_mood": "Annoyed",
+      "sandrone_text": "喂！你到底有沒有在看棋盤啊！白白送子簡直不可理喻，快給本小姐收回去重走！",
+      "last_voiceline_id": "discouraged_blunder",
+      "verdict": "Discouraged",
+      "tier": "Blunder",
+      "cp_loss": 832,
+      "reasons": [
+        "將主教放到無保護的 a6 格，對手可直接以 Nxa6 白吃。",
+        "較佳應手為 d4，可避免讓出先手（此步損失約 8.32 兵評估值）。"
+      ],
+      "best_san": "d4"
+    },
+    {
+      "screenshot": "04_retry_and_encouraged.png",
+      "phase": "PlayerTurn",
+      "fen": "r1bqkbnr/pppnpppp/3p4/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3",
+      "eval_white": "+0.38",
+      "sandrone_mood": "Pleased",
+      "sandrone_text": "哼，這一步算得還真準。算你有認真在看盤面。",
+      "last_voiceline_id": "encouraged_best_2",
+      "verdict": "Encouraged",
+      "tier": "Best",
+      "cp_loss": 0,
+      "reasons": [
+        "積極佔領或爭奪中心關鍵格 d4，擴大己方子力活動空間。"
+      ],
+      "best_san": "d4"
+    },
+    {
+      "screenshot": "05_hint_midgame.png",
+      "phase": "PlayerTurn",
+      "fen": "r1bqkbnr/pppnpppp/3p4/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3",
+      "eval_white": "+0.55",
+      "sandrone_mood": "Neutral",
+      "sandrone_text": "真是拿你沒辦法……法潔歐，把最佳路線標出來。就幫你這一次，下不為例！",
+      "last_voiceline_id": "hint",
+      "verdict": "Encouraged",
+      "tier": "Best",
+      "cp_loss": 0,
+      "reasons": [
+        "積極佔領或爭奪中心關鍵格 d4，擴大己方子力活動空間。"
+      ],
+      "best_san": "d4"
+    },
+    {
+      "screenshot": "06_checkmate_endgame.png",
+      "phase": "GameOver",
+      "fen": "r1bqkb1r/pppp1Qpp/2n2n2/4p3/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 0 4",
+      "eval_white": "M0",
+      "sandrone_mood": "Pleased",
+      "sandrone_text": "哼，幹得還不錯嘛，旅行者。勉為其難允許你得意一下……下次也只能找本小姐下棋，聽見沒有？",
+      "last_voiceline_id": "win",
+      "verdict": "Encouraged",
+      "tier": "Best",
+      "cp_loss": 0,
+      "reasons": [
+        "以 Qxf7# 直接將殺對手國王，結束對局！"
+      ],
+      "best_san": "Qxf7#"
+    }
+  ]
+}

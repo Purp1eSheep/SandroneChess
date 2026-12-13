@@ -1,0 +1,22 @@
+[package]
+name = "sandrone-chess"
+version = "0.1.0"
+edition = "2024"
+description = "Native Rust Chess Coach with Sandrone (Genshin Impact) & Stockfish 19"
+
+[lib]
+name = "sandrone_chess"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sandrone-chess"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.31"
+shakmaty = "0.27"
+resvg = "0.45"
+image = { version = "0.25", default-features = false, features = ["png"] }
+rodio = { version = "0.20", default-features = false, features = ["symphonia-mp3"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
