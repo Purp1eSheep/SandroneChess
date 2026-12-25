@@ -110,6 +110,6 @@ User / DemoRunner ─► GameState::submit_player_move (src/game/actions.rs)
   - `RUSTFLAGS="-D warnings" cargo test --all-targets`
   - `RUSTFLAGS="-D warnings" cargo build --release`
 - **Interactive Run**: `cargo run --release` (defaults to Stockfish 19 at `/usr/sbin/stockfish`; override via `SANDRONE_STOCKFISH_PATH`).
-- **Live GUI Verification Run**: `./target/release/sandrone-chess --demo-dir ./verification_artifacts` (requires display compositor; `DemoRunner` waits `>= 320ms` per stage so `eval_bar` animations settle before screenshot capture).
+- **Live GUI Verification Run**: `./target/release/sandrone-chess --demo-dir ./verification_artifacts` (requires a live Wayland/X11 display compositor—do NOT run the GUI binary in a headless terminal or it will fail immediately with `WinitEvent`; `DemoRunner` waits `>= 320ms` per stage so `eval_bar` animations settle before screenshot capture).
 - **Offline Voice Regeneration**:
   - `MPLCONFIGDIR=/tmp/matplotlib HF_HUB_OFFLINE=1 /tmp/f5tts-venv/bin/python scripts/clone_sandrone_voicelines.py` (with official `.wav` refs in `/tmp/sandrone_refs/` and cached `F5TTS_v1_Base` + `vocos-mel-24khz` in `~/.cache/huggingface/hub/`).
